@@ -1,0 +1,20 @@
+{
+  "name": "jcloud",
+  "package": "jcloud",
+  "version": "1.0.0",
+  "title": "مكتبة jcloud للغة APL",
+  "description": "مكتبة jcloud للغة APL. كلمات عربية للغة APL تلف حزمة jcloud.",
+  "entry": "jcloud_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jcloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jcloud"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jcloud"
+}
